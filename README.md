@@ -28,7 +28,7 @@
 ## 📦 Installation
 
 ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
-![Shell](https://img.shields.io/badge/Shell-50FA7B) [![PyPI](https://img.shields.io/pypi/v/zazen-tui?color=1E40AF&logo=pypi&logoColor=FFD43B)](https://pypi.org/project/zazen-tui/) Install globally in an isolated environment using [pipx](https://pypa.io):
+![Shell](https://img.shields.io/badge/Shell-50FA7B) [![PyPI](https://img.shields.io/pypi/v/hijri-tui?color=1E40AF&logo=pypi&logoColor=FFD43B)](https://pypi.org/project/hijri-tui/) Install globally in an isolated environment using [pipx](https://pypa.io):
 
 
 ```bash
