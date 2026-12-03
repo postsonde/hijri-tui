@@ -1,8 +1,6 @@
 # ☪ hijri-tui
-
-**Terminal UI for the Islamic Hijri calendar  🌑 🌒 🌓 🌔 🌕 🌖 🌗 🌘 with lunar phases, Sunnah fasting days, and holy days — styled in the Dracula dark theme.**
-
-Powered by [Textual](https://textualize.io) and the [AlAdhan Islamic Calendar API](https://aladhan.com).
+> **⚡ RAW INTERFACE // postsonde·**<br>
+>**Terminal UI for the Islamic Hijri calendar  🌑 🌒 🌓 🌔 🌕 🌖 🌗 🌘 with lunar phases, Sunnah fasting days, and holy days — styled in the Dracula dark theme.** Powered by [Textual](https://textualize.io) and the [AlAdhan Islamic Calendar API](https://aladhan.com).
 
 ---
 
@@ -29,7 +27,9 @@ Powered by [Textual](https://textualize.io) and the [AlAdhan Islamic Calendar AP
 
 ## 📦 Installation
 
-### From Source (Editable / Local)
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B) [![PyPI](https://img.shields.io/pypi/v/zazen-tui?color=1E40AF&logo=pypi&logoColor=FFD43B)](https://pypi.org/project/zazen-tui/) Install globally in an isolated environment using [pipx](https://pypa.io):
+
 
 ```bash
 pipx install hijri-tui
@@ -66,13 +66,13 @@ hijri
 
 ## 📄 License
 
-* [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  **🄯** ![All Lights returned](https://img.shields.io/badge/All%20Lights%20returned-000000) **©** [postsonde](https://postsonde.github.io)
+* [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  **🄯** ![All Lights Returned](https://img.shields.io/badge/All%20Lights%20Returned-D4AF37) **©** [postsonde](https://postsonde.github.io)·
 
 ---
 
 ## ☪ Islamic Terminal Suite (Dracula Theme)
-
-A minimalist suite of Islamic terminal applications built with Python & [Textual](https://textualize.io), styled in the [Dracula](https://draculatheme.com) dark theme.
+> **⚡ RAW INTERFACE // postsonde·**<br>
+> A minimalist suite of Islamic terminal applications bundle built with Python & [Textual](https://textualize.io), styled in the [Dracula](https://draculatheme.com) dark theme.
 
 <p align="center">
   <img src="islamic-tui-suite.gif" alt="Islamic Terminal Suite Demo" width="85%" />
@@ -86,4 +86,4 @@ A minimalist suite of Islamic terminal applications built with Python & [Textual
 | **[asma-tui](https://github.com/postsonde/asma-tui.git)** | `asma` | Learn the 99 Names of Allah with flashcards, streak quiz & directory |
 
 ---
-`[Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid]`
+<p align="center"><code>Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid</code></p>
